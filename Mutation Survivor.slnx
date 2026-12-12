@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="MutationSurvivor.Tests.EditMode.csproj" />
+  <Project Path="MutationSurvivor.Game.csproj" />
+  <Project Path="MutationSurvivor.Tests.PlayMode.csproj" />
+  <Project Path="MutationSurvivor.Editor.csproj" />
+</Solution>

@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Player
+  - Enemy
+  - PlayerProjectile
+  - EnemyProjectile
+  - Pickup
+  - World
+  - Hazard
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 3137079997
+    locked: 0
+  - name: Floor
+    uniqueID: 1587810493
+    locked: 0
+  - name: Props
+    uniqueID: 1504818033
+    locked: 0
+  - name: Pickups
+    uniqueID: 3826884322
+    locked: 0
+  - name: Actors
+    uniqueID: 4182086795
+    locked: 0
+  - name: Projectiles
+    uniqueID: 263044971
+    locked: 0
+  - name: Effects
+    uniqueID: 1496308997
+    locked: 0
+  - name: Overlay
+    uniqueID: 2102247843
+    locked: 0
+  m_RenderingLayers:
+  - Default

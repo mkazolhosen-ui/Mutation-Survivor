@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4453f8873d94a264dae2fc710d65a480, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: MutationSurvivor.Game::MutationSurvivor.Content.GameConfig
+  id: config.game
+  controls: {fileID: -944628639613478452, guid: 5e8dc95b36f46724688b02707a248099, type: 3}
+  referenceWorldWidth: 20
+  referenceWorldHeight: 11.25
+  orthographicSizeOverride: 0
+  arenaWidth: 18
+  arenaHeight: 10
